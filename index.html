@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>RajAudioBox – Free Online Audio Tools for Editing, Converting &amp; Enhancing</title>
+    <meta
+      name="description"
+      content="Cut, trim, merge, convert, compress, record, and enhance audio files online for free with RajAudioBox. Privacy-focused browser audio utilities by RajToolBox Network."
+    />
+    <meta name="theme-color" content="#0B1020" />
+    <link rel="canonical" href="https://rajaudiobox.online/" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="RajAudioBox" />
+    <meta property="og:url" content="https://rajaudiobox.online/" />
+    <meta
+      property="og:title"
+      content="RajAudioBox – Free Online Audio Tools for Editing, Converting &amp; Enhancing"
+    />
+    <meta
+      property="og:description"
+      content="Cut, trim, merge, convert, compress, record, and enhance audio files online for free with RajAudioBox. Part of RajToolBox Network."
+    />
+    <meta property="og:image" content="https://rajaudiobox.online/src/assets/images/audio_waveform_banner_1796723821111.jpg" />
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta
+      name="twitter:title"
+      content="RajAudioBox – Free Online Audio Tools for Editing, Converting &amp; Enhancing"
+    />
+    <meta
+      name="twitter:description"
+      content="Cut, trim, merge, convert, compress, record, and enhance audio files online for free with RajAudioBox."
+    />
+    <meta name="twitter:image" content="https://rajaudiobox.online/src/assets/images/audio_waveform_banner_1796723821111.jpg" />
+
+    <!-- Typography: Plus Jakarta Sans + JetBrains Mono -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Prevent theme flicker before hydration -->
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('rajaudiobox-theme');
+          var theme = saved === 'light' ? 'light' : 'dark';
+          var root = document.documentElement;
+          if (theme === 'dark') {
+            root.classList.add('dark');
+          } else {
+            root.classList.remove('dark');
+          }
+        } catch (e) {
+          document.documentElement.classList.add('dark');
+        }
+      })();
+    </script>
+
+    <!-- Structured Data: Organization & WebSite -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "Organization",
+            "@id": "https://rajaudiobox.online/#organization",
+            "name": "RajAudioBox",
+            "url": "https://rajaudiobox.online",
+            "logo": "https://rajaudiobox.online/favicon.svg",
+            "founder": {
+              "@type": "Person",
+              "name": "Raj Singh Sengar"
+            },
+            "parentOrganization": {
+              "@type": "Organization",
+              "name": "RajToolBox Network"
+            },
+            "description": "RajAudioBox is an online audio tools platform and a part of RajToolBox Network providing accessible browser-based audio editing, conversion, recording, and enhancement utilities."
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://rajaudiobox.online/#website",
+            "url": "https://rajaudiobox.online",
+            "name": "RajAudioBox",
+            "publisher": {
+              "@id": "https://rajaudiobox.online/#organization"
+            },
+            "potentialAction": {
+              "@type": "SearchAction",
+              "target": "https://rajaudiobox.online/all-tools?q={search_term_string}",
+              "query-input": "required name=search_term_string"
+            }
+          }
+        ]
+      }
+    </script>
+  </head>
+  <body class="bg-[#F7F8FC] text-[#0F172A] dark:bg-[#0B1020] dark:text-[#F8FAFC] antialiased selection:bg-[#7C3AED]/30 selection:text-[#F8FAFC]">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

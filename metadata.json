@@ -1,0 +1,6 @@
+{
+  "name": "RajAudioBox",
+  "description": "Free online audio tools for editing, converting, recording, and enhancing audio files directly in your browser. Part of RajToolBox Network.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

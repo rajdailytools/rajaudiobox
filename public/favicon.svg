@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="rab-bg" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#7C3AED" />
+      <stop offset="100%" stop-color="#2563EB" />
+    </linearGradient>
+    <linearGradient id="rab-wave" x1="14" y1="32" x2="50" y2="32" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F8FAFC" />
+      <stop offset="100%" stop-color="#22D3EE" />
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="16" fill="url(#rab-bg)" />
+  <rect x="14" y="27" width="4.5" height="10" rx="2.25" fill="url(#rab-wave)" />
+  <rect x="22" y="19" width="4.5" height="26" rx="2.25" fill="url(#rab-wave)" />
+  <rect x="30" y="13" width="4.5" height="38" rx="2.25" fill="url(#rab-wave)" />
+  <rect x="38" y="21" width="4.5" height="22" rx="2.25" fill="url(#rab-wave)" />
+  <rect x="46" y="26" width="4.5" height="12" rx="2.25" fill="url(#rab-wave)" />
+</svg>
